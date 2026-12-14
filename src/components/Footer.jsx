@@ -23,7 +23,7 @@ export default function Footer({ onNavigate }) {
             className="inline-block"
           >
             <img
-              src="/images/Logo-Mohinstal-balanced-inverse.svg"
+              src={`${import.meta.env.BASE_URL}images/Logo-Mohinstal-balanced-inverse.svg`}
               alt="MOHINSTAL logo"
               className="h-[72px] md:h-[90px] w-auto object-contain"
             />

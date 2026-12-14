@@ -41,7 +41,7 @@ export default function ContactPage() {
           className="absolute inset-0 z-0 pointer-events-none"
         >
           <img
-            src="/images/photo-1552973315-27072571ee52-960x640.avif"
+            src={`${import.meta.env.BASE_URL}images/photo-1552973315-27072571ee52-960x640.avif`}
             alt=""
             className="w-full h-full object-cover object-center blur-[4px] scale-105"
             fetchPriority="high"

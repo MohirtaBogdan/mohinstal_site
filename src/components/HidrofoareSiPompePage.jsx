@@ -20,7 +20,7 @@ export default function HidrofoareSiPompePage({ onNavigate }) {
   return (
     <ServiceDetailLayout
       title="Hidrofoare și pompe"
-      image="/images/getty-images-YVAQyVwUBD8-unsplash-1536x1029.jpg"
+      image={`${import.meta.env.BASE_URL}images/getty-images-YVAQyVwUBD8-unsplash-1536x1029.jpg`}
       imageAlt="Instalație hidrofor și pompă de apă"
       lede="Oferim hidrofoare și pompe fiabile pentru alimentarea cu apă, irigații, drenaj sau creșterea presiunii. Gama include pompe submersibile, de suprafață, de circulație și accesorii, cu montaj, consultanță și service profesional. Soluții eficiente pentru uz casnic, agricol sau industrial."
       tocItems={TOC_ITEMS}

@@ -28,7 +28,7 @@ export default function PanouriSolarePage({ onNavigate }) {
   return (
     <ServiceDetailLayout
       title="Panouri solare"
-      image="/images/raze-solar-Q8V1EEvnJgk-unsplash-1-1536x864.jpg"
+      image={`${import.meta.env.BASE_URL}images/raze-solar-Q8V1EEvnJgk-unsplash-1-1536x864.jpg`}
       imageAlt="Montaj panouri solare pe acoperiș"
       lede="Eficiente, ecologice și economice, panourile solare pentru încălzirea apei transformă energia solară în confort zilnic. Sunt ideale pentru locuințe moderne, reduc costurile la utilități și contribuie la protejarea mediului. O soluție durabilă, cu randament garantat."
       tocItems={TOC_ITEMS}
@@ -140,7 +140,7 @@ export default function PanouriSolarePage({ onNavigate }) {
 
       <figure className="m-0 mt-[5px] rounded-[12.5px] overflow-hidden">
         <img
-          src="/images/481275692_3924858127759920_3908192439579162549_n.jpg"
+          src={`${import.meta.env.BASE_URL}images/481275692_3924858127759920_3908192439579162549_n.jpg`}
           alt="Panouri solare pe acoperisul casei pentru incalzirea apei"
           className="w-full h-auto object-cover"
         />

@@ -30,7 +30,7 @@ export default function Header({ currentPath = '/', onNavigate }) {
           className="shrink-0"
         >
           <img
-            src="/images/Logo-Mohinstal-balanced.svg"
+            src={`${import.meta.env.BASE_URL}images/Logo-Mohinstal-balanced.svg`}
             alt="MOHINSTAL logo"
             className="h-[52px] md:h-[83px] w-auto object-contain"
           />

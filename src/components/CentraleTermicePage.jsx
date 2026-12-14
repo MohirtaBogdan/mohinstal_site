@@ -12,7 +12,7 @@ export default function CentraleTermicePage({ onNavigate }) {
   return (
     <ServiceDetailLayout
       title="Centrale termice"
-      image="/images/481106949_3924838104428589_6296520927854816098_n.jpg"
+      image={`${import.meta.env.BASE_URL}images/481106949_3924838104428589_6296520927854816098_n.jpg`}
       imageAlt="Instalator autorizat centrala termica"
       lede="Centralele termice reprezintă soluția ideală pentru asigurarea confortului termic și a apei calde menajere în orice locuință. Eficiente, economice și ușor de controlat, acestea oferă independență față de sistemele centralizate și permit reglarea temperaturii în funcție de nevoile fiecărei familii."
       tocItems={TOC_ITEMS}
@@ -116,7 +116,7 @@ export default function CentraleTermicePage({ onNavigate }) {
 
       <figure className="m-0 mt-[10px] rounded-[12.5px] overflow-hidden">
         <img
-          src="/images/481767697_3924858104426589_1933563646784781537_n.jpg"
+          src={`${import.meta.env.BASE_URL}images/481767697_3924858104426589_1933563646784781537_n.jpg`}
           alt="Montaj centrale termice"
           className="w-full h-auto object-cover"
         />
@@ -124,7 +124,7 @@ export default function CentraleTermicePage({ onNavigate }) {
 
       <figure className="m-0 mt-[10px] rounded-[12.5px] overflow-hidden">
         <img
-          src="/images/53666086_2301508783428204_4500350209733165056_n-720x960.jpg"
+          src={`${import.meta.env.BASE_URL}images/53666086_2301508783428204_4500350209733165056_n-720x960.jpg`}
           alt="Montaj incalzire in pardoseala"
           className="w-full h-auto object-cover"
         />

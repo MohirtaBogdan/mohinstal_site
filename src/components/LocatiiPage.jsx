@@ -18,7 +18,7 @@ export default function LocatiiPage({ onNavigate }) {
           className="absolute inset-0 z-0 pointer-events-none"
         >
           <img
-            src="/images/locatii-hero.jpg"
+            src={`${import.meta.env.BASE_URL}images/locatii-hero.jpg`}
             alt="Imagine care conține o hartă"
             className="w-full h-full object-cover object-center blur-[4px] scale-105"
             fetchPriority="high"

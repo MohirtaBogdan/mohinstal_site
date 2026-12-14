@@ -18,7 +18,7 @@ export default function ServiciiPage({ onNavigate }) {
           className="absolute inset-0 z-0 pointer-events-none"
         >
           <img
-            src="/images/servicii-hero.jpg"
+            src={`${import.meta.env.BASE_URL}images/servicii-hero.jpg`}
             alt=""
             className="w-full h-full object-cover object-center blur-[4px] scale-105"
             fetchPriority="high"

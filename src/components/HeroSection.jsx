@@ -30,7 +30,7 @@ export default function HeroSection() {
           <div className="w-full">
             <figure className="m-0 rounded-[12.5px] overflow-hidden">
               <img
-                src="/images/481106949_3924838104428589_6296520927854816098_n.jpg"
+                src={`${import.meta.env.BASE_URL}images/481106949_3924838104428589_6296520927854816098_n.jpg`}
                 alt="Instalator autorizat centrala termica"
                 className="w-full h-[360px] sm:h-[440px] lg:h-[516px] object-cover rounded-[12.5px] block"
                 fetchPriority="high"

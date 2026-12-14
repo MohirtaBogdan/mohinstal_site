@@ -29,7 +29,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
   return (
     <ServiceDetailLayout
       title="Încălzire în pardoseala"
-      image="/images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg"
+      image={`${import.meta.env.BASE_URL}images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg`}
       imageAlt="Sistem de încălzire în pardoseală"
       lede="Încălzirea în pardoseală oferă un confort termic uniform, eficiență energetică ridicată și un design liber de radiatoare. Este soluția modernă, elegantă și economică pentru orice locuință."
       tocItems={TOC_ITEMS}
@@ -178,21 +178,21 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       <div className="flex flex-col gap-[16px] mt-[10px]">
         <figure className="m-0 rounded-[12.5px] overflow-hidden">
           <img
-            src="/images/WhatsApp-Image-2025-06-05-at-15.13.10_9bba6337-720x960.jpg"
+            src={`${import.meta.env.BASE_URL}images/WhatsApp-Image-2025-06-05-at-15.13.10_9bba6337-720x960.jpg`}
             alt="incalzire in pardoseala"
             className="w-full h-auto object-cover"
           />
         </figure>
         <figure className="m-0 rounded-[12.5px] overflow-hidden">
           <img
-            src="/images/WhatsApp-Image-2025-06-05-at-15.13.11_82008c76-720x960.jpg"
+            src={`${import.meta.env.BASE_URL}images/WhatsApp-Image-2025-06-05-at-15.13.11_82008c76-720x960.jpg`}
             alt="incalzire in pardoseala"
             className="w-full h-auto object-cover"
           />
         </figure>
         <figure className="m-0 rounded-[12.5px] overflow-hidden">
           <img
-            src="/images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg"
+            src={`${import.meta.env.BASE_URL}images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg`}
             alt="incalzire in pardoseala"
             className="w-full h-auto object-cover"
           />

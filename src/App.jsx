@@ -36,29 +36,39 @@ const PAGE_TITLES = {
   '/locatii': 'Locații Mohinstal | Servicii de instalații termice și sanitare',
 }
 
+const BASE_PREFIX = import.meta.env.BASE_URL.replace(/\/$/, '')
+
+function stripBase(pathname) {
+  if (BASE_PREFIX && pathname.startsWith(BASE_PREFIX)) {
+    return pathname.slice(BASE_PREFIX.length) || '/'
+  }
+  return pathname || '/'
+}
+
 function normalizePath(pathname) {
-  if (pathname.startsWith('/servicii/aer-conditionat')) {
+  const path = stripBase(pathname)
+  if (path.startsWith('/servicii/aer-conditionat')) {
     return '/servicii/aer-conditionat'
   }
-  if (pathname.startsWith('/servicii/panouri-solare')) {
+  if (path.startsWith('/servicii/panouri-solare')) {
     return '/servicii/panouri-solare'
   }
-  if (pathname.startsWith('/servicii/centrale-termice')) {
+  if (path.startsWith('/servicii/centrale-termice')) {
     return '/servicii/centrale-termice'
   }
-  if (pathname.startsWith('/servicii/hidrofoare-si-pompe')) {
+  if (path.startsWith('/servicii/hidrofoare-si-pompe')) {
     return '/servicii/hidrofoare-si-pompe'
   }
-  if (pathname.startsWith('/servicii/pompe-de-caldura')) {
+  if (path.startsWith('/servicii/pompe-de-caldura')) {
     return '/servicii/pompe-de-caldura'
   }
-  if (pathname.startsWith('/servicii/incalzire-in-pardoseala')) {
+  if (path.startsWith('/servicii/incalzire-in-pardoseala')) {
     return '/servicii/incalzire-in-pardoseala'
   }
-  if (pathname.startsWith('/servicii')) return '/servicii'
-  if (pathname.startsWith('/despre-noi')) return '/despre-noi'
-  if (pathname.startsWith('/contact')) return '/contact'
-  if (pathname.startsWith('/locatii')) return '/locatii'
+  if (path.startsWith('/servicii')) return '/servicii'
+  if (path.startsWith('/despre-noi')) return '/despre-noi'
+  if (path.startsWith('/contact')) return '/contact'
+  if (path.startsWith('/locatii')) return '/locatii'
   return '/'
 }
 
@@ -82,9 +92,12 @@ export default function App() {
   const navigate = useCallback((to) => {
     const [rawPath, hash] = to.split('#')
     const targetPath = normalizePath(rawPath || '/')
+    const nextPathname = `${BASE_PREFIX}${targetPath}`
+    const nextHash = hash ? `#${hash}` : ''
+    const nextUrl = `${nextPathname}${nextHash}`
 
-    if (window.location.pathname !== rawPath || window.location.hash !== (hash ? `#${hash}` : '')) {
-      window.history.pushState({}, '', to)
+    if (window.location.pathname !== nextPathname || window.location.hash !== nextHash) {
+      window.history.pushState({}, '', nextUrl)
     }
 
     setCurrentPath(targetPath)

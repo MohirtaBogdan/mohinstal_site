@@ -4,7 +4,7 @@ export const SERVICE_ITEMS = [
     title: 'Panouri solare',
     description:
       'Eficiente, ecologice și economice, panourile solare pentru încălzirea apei transformă energia solară în confort zilnic. Sunt ideale pentru locuințe moderne, reduc costurile la utilități și contribuie la protejarea mediului. O soluție durabilă, cu randament garantat.',
-    image: '/images/raze-solar-Q8V1EEvnJgk-unsplash-1-1536x864.jpg',
+    image: `${import.meta.env.BASE_URL}images/raze-solar-Q8V1EEvnJgk-unsplash-1-1536x864.jpg`,
     alt: 'Montaj panouri solare pe acoperiș',
     href: '/servicii/panouri-solare',
   },
@@ -13,7 +13,7 @@ export const SERVICE_ITEMS = [
     title: 'Centrale termice',
     description:
       'Centralele termice reprezintă soluția ideală pentru asigurarea confortului termic și a apei calde menajere în orice locuință. Eficiente, economice și ușor de controlat, acestea oferă independență față de sistemele centralizate și permit reglarea temperaturii în funcție de nevoile fiecărei familii.',
-    image: '/images/481106949_3924838104428589_6296520927854816098_n.jpg',
+    image: `${import.meta.env.BASE_URL}images/481106949_3924838104428589_6296520927854816098_n.jpg`,
     alt: 'Instalator autorizat centrala termica',
     href: '/servicii/centrale-termice',
   },
@@ -22,7 +22,7 @@ export const SERVICE_ITEMS = [
     title: 'Pompe de căldură',
     description:
       'Pompele de căldură sunt soluții moderne și eficiente pentru încălzirea locuinței și a apei menajere, folosind energie regenerabilă din aer, apă sau sol. Asigură economie de până la 75% la facturi, funcționează tot anul și reduc impactul asupra mediului. Confort, eficiență și sustenabilitate într-un singur sistem.',
-    image: '/images/air-source-heat-pump-2.2044x1363-1536x1024.jpg',
+    image: `${import.meta.env.BASE_URL}images/air-source-heat-pump-2.2044x1363-1536x1024.jpg`,
     alt: 'Pompa de caldura instalata la exterior',
     href: '/servicii/pompe-de-caldura',
   },
@@ -31,7 +31,7 @@ export const SERVICE_ITEMS = [
     title: 'Încălzire în pardoseala',
     description:
       'Încălzirea în pardoseală oferă un confort termic uniform, eficiență energetică ridicată și un design liber de radiatoare. Este soluția modernă, elegantă și economică pentru orice locuință.',
-    image: '/images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg`,
     alt: 'Sistem de încălzire în pardoseală',
     href: '/servicii/incalzire-in-pardoseala',
   },
@@ -40,7 +40,7 @@ export const SERVICE_ITEMS = [
     title: 'Hidrofoare și pompe',
     description:
       'Oferim hidrofoare și pompe fiabile pentru alimentarea cu apă, irigații, drenaj sau creșterea presiunii. Gama include pompe submersibile, de suprafață, de circulație și accesorii, cu montaj, consultanță și service profesional. Soluții eficiente pentru uz casnic, agricol sau industrial.',
-    image: '/images/getty-images-YVAQyVwUBD8-unsplash-1536x1029.jpg',
+    image: `${import.meta.env.BASE_URL}images/getty-images-YVAQyVwUBD8-unsplash-1536x1029.jpg`,
     alt: 'Instalație hidrofor și pompă de apă',
     href: '/servicii/hidrofoare-si-pompe',
   },
@@ -49,7 +49,7 @@ export const SERVICE_ITEMS = [
     title: 'Aer condiționat',
     description:
       'Sistemele de aer condiționat moderne asigură răcire eficientă vara și încălzire suplimentară iarna, oferind un climat interior optim. Silențioase, economice și ușor de controlat, ele aduc confort și aer curat în orice spațiu.',
-    image: '/images/getty-images-kpZiPQqZSpc-unsplash-1536x1024.jpg',
+    image: `${import.meta.env.BASE_URL}images/getty-images-kpZiPQqZSpc-unsplash-1536x1024.jpg`,
     alt: 'Montaj aparat de aer condiționat',
     href: '/servicii/aer-conditionat',
   },
@@ -88,7 +88,7 @@ export const PROCESS_STEPS = [
     title: 'Ne contactezi',
     description:
       'Totul începe cu un mesaj sau un apel. Ne spui ce problemă ai sau ce soluție cauți, iar noi te ascultăm cu atenție.',
-    image: '/images/jonas-leupe-wK-elt11pF0-unsplash-960x640.jpg',
+    image: `${import.meta.env.BASE_URL}images/jonas-leupe-wK-elt11pF0-unsplash-960x640.jpg`,
     alt: 'Client contactând echipa prin telefon',
   },
   {
@@ -96,7 +96,7 @@ export const PROCESS_STEPS = [
     title: 'Găsim soluția împreună',
     description:
       'Analizăm situația, îți oferim cele mai potrivite opțiuni și stabilim împreună varianta ideală, adaptată nevoilor tale.',
-    image: '/images/andrej-lisakov-ae5j-TuMHNA-unsplash-960x640.jpg',
+    image: `${import.meta.env.BASE_URL}images/andrej-lisakov-ae5j-TuMHNA-unsplash-960x640.jpg`,
     alt: 'Planificarea soluției tehnice împreună cu echipa',
   },
   {
@@ -104,7 +104,7 @@ export const PROCESS_STEPS = [
     title: 'Rezolvăm problema',
     description:
       'Intervenim rapid, profesionist și cu materiale de calitate. Ne ocupăm de tot, iar tu te bucuri de o lucrare sigură și eficientă.',
-    image: '/images/pablo-merchan-montes-_0At75313tE-unsplash-960x640.jpg',
+    image: `${import.meta.env.BASE_URL}images/pablo-merchan-montes-_0At75313tE-unsplash-960x640.jpg`,
     alt: 'Execuția lucrării de instalații',
   },
 ]

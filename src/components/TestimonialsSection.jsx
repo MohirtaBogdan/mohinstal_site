@@ -93,7 +93,7 @@ export default function TestimonialsSection() {
             Materiale de cea mai bună calitate de la partenerii noștri
           </p>
           <img
-            src="/images/romstal-logo.png"
+            src={`${import.meta.env.BASE_URL}images/romstal-logo.png`}
             alt="Logo Romstal"
             className="h-[36px] w-auto object-contain"
           />

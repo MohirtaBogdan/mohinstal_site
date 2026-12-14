@@ -36,7 +36,7 @@ export default function PompeDeCalduraPage({ onNavigate }) {
   return (
     <ServiceDetailLayout
       title="Pompe de căldură"
-      image="/images/air-source-heat-pump-2.2044x1363-1536x1024.jpg"
+      image={`${import.meta.env.BASE_URL}images/air-source-heat-pump-2.2044x1363-1536x1024.jpg`}
       imageAlt="Pompa de caldura instalata la exterior"
       lede="Pompele de căldură sunt soluții moderne și eficiente pentru încălzirea locuinței și a apei menajere, folosind energie regenerabilă din aer, apă sau sol. Asigură economie de până la 75% la facturi, funcționează tot anul și reduc impactul asupra mediului. Confort, eficiență și sustenabilitate într-un singur sistem."
       tocItems={TOC_ITEMS}

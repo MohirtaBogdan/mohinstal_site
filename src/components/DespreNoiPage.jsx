@@ -8,7 +8,7 @@ export default function DespreNoiPage() {
           className="absolute inset-0 z-0 pointer-events-none"
         >
           <img
-            src="/images/480727290_3924837837761949_7612726599081651570_n-720x960.jpg"
+            src={`${import.meta.env.BASE_URL}images/480727290_3924837837761949_7612726599081651570_n-720x960.jpg`}
             alt="Echipa MOHINSTAL"
             className="w-full h-full object-cover object-center blur-[4px] scale-105"
             fetchPriority="high"

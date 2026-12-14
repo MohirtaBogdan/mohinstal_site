@@ -25,7 +25,7 @@ export default function AerConditionatPage({ onNavigate }) {
   return (
     <ServiceDetailLayout
       title="Aer condiționat"
-      image="/images/getty-images-kpZiPQqZSpc-unsplash-1536x1024.jpg"
+      image={`${import.meta.env.BASE_URL}images/getty-images-kpZiPQqZSpc-unsplash-1536x1024.jpg`}
       imageAlt="Montaj aparat de aer condiționat"
       lede="Sistemele de aer condiționat moderne asigură răcire eficientă vara și încălzire suplimentară iarna, oferind un climat interior optim. Silențioase, economice și ușor de controlat, ele aduc confort și aer curat în orice spațiu."
       tocItems={TOC_ITEMS}
@@ -190,7 +190,7 @@ export default function AerConditionatPage({ onNavigate }) {
 
       <figure className="m-0 mt-[10px] rounded-[12.5px] overflow-hidden">
         <img
-          src="/images/pexels-rachel-claire-4993065-640x960.jpg"
+          src={`${import.meta.env.BASE_URL}images/pexels-rachel-claire-4993065-640x960.jpg`}
           alt="Unitate aer conditionat"
           className="w-full h-auto object-cover"
         />
