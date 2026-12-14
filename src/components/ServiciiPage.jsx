@@ -62,7 +62,7 @@ export default function ServiciiPage({ onNavigate }) {
                   </figure>
 
                   <div className="relative z-10 flex flex-col gap-[10px]">
-                    <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+                    <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                       <a
                         href={targetHref}
                         onClick={(e) => handleCardClick(e, targetHref)}

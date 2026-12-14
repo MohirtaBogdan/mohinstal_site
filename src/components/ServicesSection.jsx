@@ -18,7 +18,7 @@ export default function ServicesSection({ onNavigate }) {
           <p className="text-[13.5px] font-bold uppercase tracking-[5px] leading-[14.85px] text-[#f67c37] pl-[5px] m-0">
             CE FACEM
           </p>
-          <h2 className="text-[30px] md:text-[35.54px] font-bold leading-[1.08] text-[#0f0f24] m-0">
+          <h2 className="text-[30px] md:text-[35px] font-black leading-[1] text-[#0f0f24] m-0">
             Gama de servicii
           </h2>
           <p className="text-[18px] font-normal leading-[23.1px] text-[#0f0f24] max-w-[1320px] text-center m-0">
@@ -46,11 +46,11 @@ export default function ServicesSection({ onNavigate }) {
               </figure>
 
               <div className="relative z-10 flex flex-col gap-[10px]">
-                <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+                <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                   <a
                     href={service.href}
                     onClick={(e) => handleCardClick(e, service.href)}
-                    className="text-white hover:text-[#f67c37] transition-colors no-underline after:content-[''] after:absolute after:inset-0"
+                    className="text-white transition-colors no-underline after:content-[''] after:absolute after:inset-0"
                   >
                     {service.title}
                   </a>

@@ -38,7 +38,7 @@ export default function Footer({ onNavigate }) {
             className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-[36px] md:gap-[30px]"
           >
             <div className="flex flex-col gap-[20px]">
-              <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+              <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                 Navigare
               </h3>
               <ul className="flex flex-col gap-[12px] list-none m-0 p-0">
@@ -73,7 +73,7 @@ export default function Footer({ onNavigate }) {
             </div>
 
             <div className="flex flex-col gap-[20px]">
-              <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+              <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                 <a
                   href="/servicii"
                   onClick={(e) => handleNavClick(e, '/servicii')}
@@ -103,7 +103,7 @@ export default function Footer({ onNavigate }) {
             </div>
 
             <div id="locatii" className="flex flex-col gap-[20px]">
-              <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+              <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                 Locatii
               </h3>
               <ul className="flex flex-col gap-[12px] list-none m-0 p-0">
@@ -124,7 +124,7 @@ export default function Footer({ onNavigate }) {
 
           {/* Contact Column */}
           <div className="lg:col-span-5 flex flex-col gap-[25px]">
-            <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+            <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
               Contact
             </h3>
             <p className="text-[18px] leading-[23.1px] text-white/80 m-0">

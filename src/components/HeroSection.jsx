@@ -46,7 +46,7 @@ export default function HeroSection() {
               key={feature.title}
               className="border-t border-[#404040] pt-[30px] flex flex-col gap-[15px]"
             >
-              <h2 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+              <h2 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                 {feature.title}
               </h2>
               <p className="text-[18px] font-normal leading-[23.1px] text-white/80 m-0">

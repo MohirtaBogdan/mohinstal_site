@@ -57,7 +57,7 @@ export default function LocatiiPage({ onNavigate }) {
       {/* Coverage & Services Info Section */}
       <section className="bg-white text-[#0f0f24] py-[60px] md:py-[90px] px-6 md:px-[60px]">
         <div className="max-w-[1320px] mx-auto flex flex-col gap-[20px]">
-          <h2 className="text-[30px] md:text-[35.54px] font-bold leading-[1.08] text-[#0f0f24] m-0">
+          <h2 className="text-[30px] md:text-[35px] font-bold leading-[1] text-[#0f0f24] m-0">
             Serviciile noastre:
           </h2>
           <p className="text-[18px] font-normal leading-[23.1px] text-[#0f0f24] m-0">

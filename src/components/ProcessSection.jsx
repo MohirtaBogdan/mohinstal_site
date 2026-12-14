@@ -12,7 +12,7 @@ export default function ProcessSection() {
           <p className="text-[13.5px] font-bold uppercase tracking-[5px] leading-[14.85px] text-[#f67c37] pl-[5px] m-0">
             CUM FACEM
           </p>
-          <h2 className="text-[30px] md:text-[35.54px] font-bold leading-[1.08] text-white m-0">
+          <h2 className="text-[30px] md:text-[35px] font-black leading-[1] text-white m-0">
             Procesul nostru
           </h2>
           <p className="text-[18px] font-normal leading-[23.1px] text-white/80 max-w-[1320px] text-center m-0">
@@ -36,10 +36,10 @@ export default function ProcessSection() {
               </figure>
 
               <div className="flex flex-col gap-[12px] pt-[24px]">
-                <span className="text-[35.54px] font-bold leading-[1] text-[#f67c37]">
+                <span className="text-[35px] font-bold leading-[1] text-[#f67c37]">
                   {item.step}
                 </span>
-                <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
+                <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
                   {item.title}
                 </h3>
                 <p className="text-[18px] font-normal leading-[23.1px] text-white/80 m-0">
