@@ -17,7 +17,7 @@ export default function TestimonialsSection() {
               <p className="text-[13.5px] font-bold uppercase tracking-[5px] leading-[14.85px] text-[#f67c37] pl-[5px] m-0">
                 CUI FACEM
               </p>
-              <h2 className="text-[30px] md:text-[35.54px] font-bold leading-[1.08] text-[#0f0f24] m-0">
+              <h2 className="text-[30px] md:text-[35px] font-black leading-[1] text-[#0f0f24] m-0">
                 Recenziile clientilor
               </h2>
             </div>

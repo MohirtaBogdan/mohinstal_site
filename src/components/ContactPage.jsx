@@ -120,7 +120,7 @@ export default function ContactPage() {
 
           {/* Right Column: FAQ Accordion */}
           <div className="lg:col-span-8 flex flex-col">
-            <h2 className="text-[30px] md:text-[35.54px] font-bold leading-[1.08] text-[#0f0f24] m-0 mb-[18px]">
+            <h2 className="text-[30px] md:text-[35px] font-bold leading-[1] text-[#0f0f24] m-0 mb-[18px]">
               Ce ai vrea să aflii?
             </h2>
             <p className="text-[18px] font-normal leading-[23.1px] text-[#0f0f24] m-0 mb-[30px]">
@@ -146,17 +146,15 @@ export default function ContactPage() {
                         {item.question}
                       </span>
                       <ChevronRightIcon
-                        className={`w-4 h-4 text-[#0f0f24] shrink-0 transition-transform duration-[250ms] ease-in-out ${
-                          isOpen ? 'rotate-90 text-[#3f3f95]' : ''
-                        }`}
+                        className={`w-4 h-4 text-[#0f0f24] shrink-0 transition-transform duration-[250ms] ease-in-out ${isOpen ? 'rotate-90 text-[#3f3f95]' : ''
+                          }`}
                       />
                     </button>
 
                     <div
                       aria-hidden={!isOpen}
-                      className={`grid transition-[grid-template-rows,opacity] duration-[250ms] ease-in-out ${
-                        isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
-                      }`}
+                      className={`grid transition-[grid-template-rows,opacity] duration-[250ms] ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                        }`}
                     >
                       <div className="overflow-hidden">
                         <div className="pb-[18px] pr-6 text-[17px] leading-[24px] text-[#0f0f24]/80">
