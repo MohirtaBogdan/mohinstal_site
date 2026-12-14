@@ -59,7 +59,7 @@ export default function PompeDeCalduraPage({ onNavigate }) {
         <strong>Ce este o pompă de căldură și cum funcționează?</strong>
       </h3>
 
-      <p className="m-0 first-letter:text-[300%] first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
+      <p className="m-0 first-letter:text-[300%]  text-justify first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
         Pompa de căldură este un sistem inteligent de climatizare care extrage energia
         termică din surse naturale – aer, apă sau sol – și o transformă în căldură pentru
         locuința ta. Tehnologia funcționează pe același principiu ca un frigider, dar în
@@ -70,7 +70,7 @@ export default function PompeDeCalduraPage({ onNavigate }) {
         În funcție de sursa de energie utilizată, există mai multe tipuri de pompe de
         căldură:
       </p>
-      <ul className="list-disc pl-[24px] m-0 space-y-1.5">
+      <ul className="list-disc pl-[24px] m-0 space-y-1.5 text-justify">
         <li>
           <strong>Aer-aer</strong> (pentru încălzirea și răcirea aerului interior),
         </li>
@@ -90,11 +90,11 @@ export default function PompeDeCalduraPage({ onNavigate }) {
 
       <h3
         id="avantajele-pompelor"
-        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] m-0"
+        className="scroll-mt-[150px] text-justify text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] m-0"
       >
         <strong>Avantajele utilizării pompelor de căldură</strong>
       </h3>
-      <ul className="list-disc pl-[24px] m-0 space-y-3">
+      <ul className="list-disc pl-[24px] m-0 space-y-3 text-justify">
         <li>
           <strong>Economii semnificative la facturile de energie</strong>
           <br />
@@ -142,7 +142,7 @@ export default function PompeDeCalduraPage({ onNavigate }) {
       >
         <strong>Ce tip de pompă de căldură ți se potrivește?</strong>
       </h3>
-      <ul className="list-disc pl-[24px] m-0 space-y-2">
+      <ul className="list-disc pl-[24px] m-0 space-y-2 text-justify">
         <li>
           <strong>Aer-apă</strong> – cel mai popular sistem, ideal pentru locuințe
           rezidențiale. Instalare ușoară, randament excelent, costuri accesibile.
@@ -170,7 +170,7 @@ export default function PompeDeCalduraPage({ onNavigate }) {
       >
         <strong>Procesul nostru – Simplu și Transparent</strong>
       </h3>
-      <ol className="list-decimal pl-[24px] m-0 space-y-2">
+      <ol className="list-decimal pl-[24px] m-0 space-y-2 text-justify">
         <li>
           <strong>Analiză energetică </strong> – evaluăm consumul actual, izolația și
           tipul de imobil.
@@ -197,7 +197,7 @@ export default function PompeDeCalduraPage({ onNavigate }) {
 
       <h3
         id="cui-se-adreseaza"
-        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] m-0"
+        className="scroll-mt-[150px] text-[22px] md:text-[24px] text-justify font-bold leading-[1.2] text-[#0f0f24] m-0"
       >
         <strong>Cui se adresează soluțiile noastre?</strong>
       </h3>

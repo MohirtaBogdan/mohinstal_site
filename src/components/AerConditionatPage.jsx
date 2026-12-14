@@ -38,7 +38,7 @@ export default function AerConditionatPage({ onNavigate }) {
         <strong>De ce este necesar un aparat de aer condiționat?</strong>
       </h2>
 
-      <p className="m-0 first-letter:text-[300%] first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
+      <p className="m-0 first-letter:text-[300%] text-justify first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
         Într-o lume în care confortul personal și eficiența spațiilor în care trăim sau
         muncim devin tot mai importante, <strong>montajul</strong>{' '}
         <strong>aerul condiționat nu mai este un lux, ci o necesitate.</strong>{' '}
@@ -52,7 +52,7 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>1. Confort termic constant, indiferent de anotimp</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Un aparat de aer condiționat asigură o{' '}
         <strong>temperatură optimă în orice moment al anului</strong>. În zilele toride de
         vară, răcirea eficientă a încăperilor este esențială pentru a preveni disconfortul
@@ -66,7 +66,7 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>2. Protecție pentru sănătate</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Aerul condiționat modern nu doar răcește, ci și <strong>filtrează aerul</strong>,
         eliminând praf, alergeni, bacterii și mirosuri neplăcute. Astfel, reduce riscul
         afecțiunilor respiratorii, alergiilor și disconfortului cauzat de umiditate
@@ -80,14 +80,14 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>3. Creșterea productivității</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         În birouri, spații comerciale sau chiar în locuințe, un climat confortabil
         contribuie la{' '}
         <strong>o concentrare mai bună, un somn odihnitor și o eficiență crescută</strong>{' '}
         în activitățile zilnice. Studiile au arătat că performanța scade semnificativ
         atunci când temperatura depășește sau scade sub limitele confortului termic.
       </p>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         <strong>În concluzie</strong>, un aparat de aer condiționat este o investiție în{' '}
         <strong>confort, sănătate și calitatea vieții</strong>. Cu tehnologia actuală,
         montajul profesional și întreținerea periodică, sistemele de climatizare oferă
@@ -109,7 +109,7 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>1. Contactarea echipei noastre</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Clientul ne contactează telefonic, pe email sau prin formularul de pe site pentru a
         solicita o ofertă sau o programare. Se oferă informații despre:
       </p>
@@ -125,11 +125,11 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>2. Consultanță tehnică / Evaluare la fața locului (opțional)</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Dacă este necesar, trimitem un tehnician pentru{' '}
         <strong>evaluarea spațiului</strong> în care urmează montajul. În acest pas:
       </p>
-      <ul className="list-disc pl-[24px] m-0 space-y-1.5">
+      <ul className="list-disc pl-[24px] m-0 space-y-1.5 text-justify">
         <li>Se stabilește poziția ideală a unității interne și externe</li>
         <li>Se verifică structura pereților, accesul la curent, scurgere etc.</li>
         <li>Se oferă o estimare a costurilor și a duratei lucrării</li>
@@ -141,7 +141,7 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>3. Programarea montajului</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         De comun acord, stabilim <strong>data și ora montajului</strong>. Lucrăm rapid și
         ne adaptăm programului clientului.
       </p>
@@ -155,7 +155,7 @@ export default function AerConditionatPage({ onNavigate }) {
       <p className="m-0">
         Echipa noastră vine pregătită cu toate uneltele și materialele necesare:
       </p>
-      <ul className="list-disc pl-[24px] m-0 space-y-1.5">
+      <ul className="list-disc pl-[24px] m-0 space-y-1.5 text-justify">
         <li>Se montează suportul unității externe</li>
         <li>Se instalează unitatea interioară</li>
         <li>Se realizează traseul frigorific și conexiunile electrice</li>
@@ -169,8 +169,8 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>5. Curățenie și predarea lucrării</strong>
       </h3>
-      <p className="m-0">La final, lăsăm spațiul curat și ordonat. Se face:</p>
-      <ul className="list-disc pl-[24px] m-0 space-y-1.5">
+      <p className="m-0 text-justify">La final, lăsăm spațiul curat și ordonat. Se face:</p>
+      <ul className="list-disc pl-[24px] m-0 space-y-1.5 text-justify">
         <li>Verificarea presiunilor</li>
         <li>Demonstrarea funcțiilor aparatului clientului</li>
         <li>Oferirea certificatului de garanție și a facturii</li>
@@ -182,7 +182,7 @@ export default function AerConditionatPage({ onNavigate }) {
       >
         <strong>6. Garanție și service post-montaj</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Oferim <strong>garanție</strong> pentru manoperă și <strong>service rapid</strong>{' '}
         dacă apar defecțiuni sau dacă este nevoie de întreținere periodică (curățare
         filtre, reîncărcare freon etc.).

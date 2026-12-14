@@ -50,7 +50,7 @@ export default function PanouriSolarePage({ onNavigate }) {
         <strong>Ce sunt panourile solare termice și cum funcționează?</strong>
       </h3>
 
-      <p className="m-0 first-letter:text-[300%] first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
+      <p className="m-0 first-letter:text-[300%] text-justify first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
         Panourile solare termice sunt dispozitive special concepute pentru a capta energia
         solară și a o transforma în căldură, utilizată în principal pentru încălzirea apei
         menajere. Sistemul este alcătuit, în general, din colectori solari (panouri), un
@@ -71,7 +71,7 @@ export default function PanouriSolarePage({ onNavigate }) {
       >
         <strong>Avantajele panourilor solare pentru încălzirea apei</strong>
       </h3>
-      <ul className="list-disc pl-[24px] m-0 space-y-3">
+      <ul className="list-disc pl-[24px] m-0 space-y-3 text-justify">
         <li>
           <strong>Reducere de până la 70% a costurilor cu încălzirea apei</strong>
           <br />
@@ -116,7 +116,7 @@ export default function PanouriSolarePage({ onNavigate }) {
       >
         <strong>Tipuri de sisteme disponibile</strong>
       </h3>
-      <ul className="list-disc pl-[24px] m-0 space-y-2">
+      <ul className="list-disc pl-[24px] m-0 space-y-2 text-justify">
         <li>
           <strong>Sisteme presurizate</strong> – ideale pentru locuințe unde presiunea apei
           trebuie să fie constantă și unde confortul este prioritar. Pot fi utilizate în
@@ -154,7 +154,7 @@ export default function PanouriSolarePage({ onNavigate }) {
       >
         <strong>Cum te ajutăm?</strong>
       </h3>
-      <ol className="list-decimal pl-[24px] m-0 space-y-2">
+      <ol className="list-decimal pl-[24px] m-0 space-y-2 text-justify">
         <li>
           <strong>Evaluare</strong> a locației și a necesarului de apă caldă.
         </li>
@@ -175,7 +175,7 @@ export default function PanouriSolarePage({ onNavigate }) {
 
       <h3
         id="investeste-energie-curata"
-        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] m-0"
+        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-justify text-[#0f0f24] m-0"
       >
         <strong>Investește în energie curată și economii reale</strong>
       </h3>

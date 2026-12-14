@@ -42,7 +42,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
         <strong>Încălzirea în pardoseală – confortul modern care pornește de la bază</strong>
       </h2>
 
-      <p className="m-0 first-letter:text-[300%] first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
+      <p className="m-0 first-letter:text-[300%] text-justify first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
         Încălzirea în pardoseală este una dintre cele mai eficiente și elegante soluții de
         climatizare interioară, ideală atât pentru locuințele moderne, cât și pentru
         spațiile comerciale sau de birouri. Acest sistem funcționează prin distribuirea
@@ -61,7 +61,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>Cum funcționează?</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         În varianta cu agent termic, un sistem de țevi instalate sub pardoseală circulă
         apă caldă provenită de la o centrală termică sau o pompă de căldură. În varianta
         electrică, rezistențele sau cablurile electrice instalate sub finisajul
@@ -86,7 +86,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>1. Confort termic superior</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Căldura este emisă uniform pe întreaga suprafață a camerei, menținând o
         temperatură constantă, ideală pentru starea de bine. Nu mai există zone reci sau
         supraincălzite.
@@ -94,7 +94,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
 
       <h3
         id="eficienta-energetica-ridicata"
-        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] mt-[10px] mb-0"
+        className="scroll-mt-[150px] text-[22px] text-justify md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] mt-[10px] mb-0"
       >
         <strong>2. Eficiență energetică ridicată</strong>
       </h3>
@@ -111,7 +111,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>3. Spațiu liber și estetic</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Fără radiatoare vizibile, pereții rămân complet liberi, oferind libertate totală
         în amenajarea spațiului. Este o soluție ideală pentru designul interior modern și
         minimalist.
@@ -123,7 +123,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>4. Mediu mai sănătos</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Încălzirea în pardoseală reduce circulația aerului și a prafului, ceea ce înseamnă
         mai puțini alergeni în încăpere. Este o opțiune excelentă pentru familii cu copii,
         vârstnici sau persoane cu probleme respiratorii.
@@ -135,7 +135,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>5. Compatibilitate cu surse regenerabile</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Este sistemul perfect pentru a fi integrat cu <strong>pompe de căldură</strong>,{' '}
         <strong>panouri solare</strong> sau <strong>sisteme fotovoltaice</strong>,
         contribuind astfel la un stil de viață mai sustenabil și la reducerea amprentei de
@@ -148,7 +148,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>6. Întreținere redusă și durabilitate</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Sistemele de încălzire în pardoseală sunt proiectate să reziste zeci de ani, iar
         intervențiile sunt rare, mai ales în cazul montajului corect realizat. Este o
         investiție pe termen lung, cu beneficii constante.
@@ -162,7 +162,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>Pentru cine este potrivită?</strong>
       </h2>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Încălzirea în pardoseală este recomandată atât pentru locuințe noi, cât și pentru
         renovări majore. Se pretează în special pentru:
       </p>
@@ -207,7 +207,7 @@ export default function IncalzireInPardosealaPage({ onNavigate }) {
       >
         <strong>Concluzie</strong>
       </h2>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         Încălzirea în pardoseală oferă un echilibru perfect între{' '}
         <strong>confort, estetică, eficiență și sănătate</strong>. Este o soluție care
         transformă orice spațiu într-un mediu cald și primitor, adaptat cerințelor vieții

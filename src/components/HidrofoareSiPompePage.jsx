@@ -44,7 +44,7 @@ export default function HidrofoareSiPompePage({ onNavigate }) {
         </strong>
       </h3>
 
-      <p className="m-0 first-letter:text-[300%] first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
+      <p className="m-0 first-letter:text-[300%] text-justify first-letter:float-left first-letter:font-bold first-letter:leading-[0.95] first-letter:mr-[0.5ex] first-letter:text-[#3f3f95]">
         Indiferent dacă este vorba despre o gospodărie, fermă, pensiune sau unitate
         industrială, <strong>gestionarea apei cu hidrofoare și pompe eficiente</strong>{' '}
         este esențială pentru a asigura presiunea constantă, fiabilitatea și economisirea
@@ -62,7 +62,7 @@ export default function HidrofoareSiPompePage({ onNavigate }) {
       >
         <strong>Tipuri de hidrofoare și pompe:</strong>
       </h3>
-      <ul className="list-disc pl-[24px] m-0 space-y-2">
+      <ul className="list-disc pl-[24px] m-0 space-y-2 text-justify" >
         <li>
           <strong>Hidrofoare</strong> – Sisteme automate care mențin presiunea constantă
           în instalații, ideale pentru locuințe, vile, pensiuni și spații comerciale.
@@ -102,7 +102,7 @@ export default function HidrofoareSiPompePage({ onNavigate }) {
       >
         <strong>Beneficiile sistemelor noastre:</strong>
       </h3>
-      <ul className="list-disc pl-[24px] m-0 space-y-2">
+      <ul className="list-disc pl-[24px] m-0 space-y-2 text-justify">
         <li>
           <strong>Presiune constantă în rețea</strong> – fără fluctuații de debit sau
           disconfort în utilizare.
@@ -137,7 +137,7 @@ export default function HidrofoareSiPompePage({ onNavigate }) {
       >
         <strong>Aplicații recomandate:</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         🏠 Gospodării individuale – pentru alimentarea cu apă și menținerea presiunii
         constante.
         <br />
@@ -157,11 +157,11 @@ export default function HidrofoareSiPompePage({ onNavigate }) {
 
       <h3
         id="de-ce-serviciile-noastre"
-        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] m-0"
+        className="scroll-mt-[150px] text-[22px] md:text-[24px] font-bold leading-[1.2] text-[#0f0f24] m-0 text-justify"
       >
         <strong>De ce să alegi serviciile noastre?</strong>
       </h3>
-      <p className="m-0">
+      <p className="m-0 text-justify">
         🔧 <strong>Expertiză tehnică</strong> – îți oferim soluția potrivită în funcție de
         adâncimea sursei, debitul necesar și aplicația dorită.
         <br />
