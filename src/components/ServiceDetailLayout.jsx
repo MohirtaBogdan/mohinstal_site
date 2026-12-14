@@ -51,7 +51,7 @@ export default function ServiceDetailLayout({
         <div className="px-6 md:px-[60px] lg:pr-[45px] py-[45px] md:py-[60px] flex flex-col">
           <div className="lg:sticky lg:top-[124px] lg:max-h-[calc(100dvh-124px)] lg:overflow-y-auto lg:pr-2 lg:max-w-[615px] lg:ml-auto w-full flex flex-col gap-[22px]">
             <div className="relative pb-[8px] after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-[70px] after:h-[3px] after:bg-[#f67c37]">
-              <h1 className="text-[36px] sm:text-[42px] lg:text-[47.37px] font-bold leading-[1.06] text-[#0f0f24] m-0">
+              <h1 className="text-[36px] pt-3 pl-2 sm:text-[42px] lg:text-[47.37px] font-bold leading-[1.06] text-[#0f0f24] m-0">
                 {title}
               </h1>
             </div>
@@ -84,11 +84,10 @@ export default function ServiceDetailLayout({
                           href={`#${item.id}`}
                           onClick={(e) => handleTocClick(e, item.id)}
                           aria-current={isActive ? 'location' : undefined}
-                          className={`inline-block py-[2px] text-[15px] leading-[20px] transition-colors no-underline ${
-                            isActive
-                              ? 'font-bold text-[#f67c37]'
-                              : 'text-[#3f3f95] hover:text-[#f67c37]'
-                          }`}
+                          className={`inline-block py-[2px] text-[15px] leading-[20px] transition-colors no-underline ${isActive
+                            ? 'font-bold text-[#f67c37]'
+                            : 'text-[#3f3f95] hover:text-[#f67c37]'
+                            }`}
                         >
                           {item.label}
                         </a>

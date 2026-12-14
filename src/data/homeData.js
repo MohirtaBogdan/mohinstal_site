@@ -132,4 +132,4 @@ export const TESTIMONIALS = [
   },
 ]
 
-export const FOOTER_LOCATIONS = ['Vrancea', 'Galați', 'Buzau', 'București']
+export const FOOTER_LOCATIONS = ['Vrancea', 'Galați', 'Buzau', 'București', 'Bacău', 'Brăila']

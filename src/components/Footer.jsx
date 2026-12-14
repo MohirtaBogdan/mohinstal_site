@@ -110,8 +110,6 @@ export default function Footer({ onNavigate }) {
                 {FOOTER_LOCATIONS.map((loc) => (
                   <li key={loc}>
                     <a
-                      href="/contact"
-                      onClick={(e) => handleNavClick(e, '/contact')}
                       className="text-[18px] text-white/70 hover:text-white transition-colors no-underline"
                     >
                       {loc}
@@ -127,7 +125,7 @@ export default function Footer({ onNavigate }) {
             <h3 className="text-[24px] md:text-[26] font-bold leading-[1.12] text-white m-0">
               Contact
             </h3>
-            <p className="text-[18px] leading-[23.1px] text-white/80 m-0">
+            <p className="text-[18px] leading-[23.1px] text-white/80 m-0 text-justify">
               Dacă ai orice întrebare sau nevoie de informații suplimentare, nu ezita să
               ne contactezi. Suntem aici pentru a-ți oferi tot suportul necesar și pentru
               a te ajuta să faci alegerea perfectă.
