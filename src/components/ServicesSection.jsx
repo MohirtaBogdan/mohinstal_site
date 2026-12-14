@@ -15,7 +15,7 @@ export default function ServicesSection({ onNavigate }) {
       <div className="max-w-[1320px] mx-auto flex flex-col gap-[45px]">
         {/* Section Intro */}
         <div className="flex flex-col items-center text-center gap-[15px]">
-          <p className="text-[13.5px] font-bold uppercase tracking-[5px] leading-[14.85px] text-[#f67c37] pl-[5px] m-0">
+          <p className="text-[16px] font-bold uppercase tracking-[5px] leading-[14.85px] text-[#f67c37] pl-[5px] m-0">
             CE FACEM
           </p>
           <h2 className="text-[30px] md:text-[35.54px] font-bold leading-[1.08] text-[#0f0f24] m-0">
