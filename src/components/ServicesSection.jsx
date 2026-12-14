@@ -1,6 +1,12 @@
 import { SERVICE_ITEMS } from '../data/homeData'
 
-export default function ServicesSection() {
+export default function ServicesSection({ onNavigate }) {
+  const handleCardClick = (e, href) => {
+    if (!onNavigate || !href.startsWith('/')) return
+    e.preventDefault()
+    onNavigate(href)
+  }
+
   return (
     <section
       id="servicii"
@@ -43,6 +49,7 @@ export default function ServicesSection() {
                 <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
                   <a
                     href={service.href}
+                    onClick={(e) => handleCardClick(e, service.href)}
                     className="text-white hover:text-[#f67c37] transition-colors no-underline after:content-[''] after:absolute after:inset-0"
                   >
                     {service.title}

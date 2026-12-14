@@ -75,25 +75,30 @@ export default function Footer({ onNavigate }) {
             <div className="flex flex-col gap-[20px]">
               <h3 className="text-[24px] md:text-[26.66px] font-bold leading-[1.12] text-white m-0">
                 <a
-                  href="/#servicii"
-                  onClick={(e) => handleNavClick(e, '/#servicii')}
+                  href="/servicii"
+                  onClick={(e) => handleNavClick(e, '/servicii')}
                   className="text-white hover:text-[#f67c37] transition-colors no-underline"
                 >
                   Servicii
                 </a>
               </h3>
               <ul className="flex flex-col gap-[12px] list-none m-0 p-0">
-                {SERVICE_ITEMS.map((service) => (
-                  <li key={service.id}>
-                    <a
-                      href={`/#${service.id}`}
-                      onClick={(e) => handleNavClick(e, `/#${service.id}`)}
-                      className="text-[18px] text-white/70 hover:text-white transition-colors no-underline"
-                    >
-                      {service.title}
-                    </a>
-                  </li>
-                ))}
+                {SERVICE_ITEMS.map((service) => {
+                  const targetHref = service.href.startsWith('/')
+                    ? service.href
+                    : `/servicii#${service.id}`
+                  return (
+                    <li key={service.id}>
+                      <a
+                        href={targetHref}
+                        onClick={(e) => handleNavClick(e, targetHref)}
+                        className="text-[18px] text-white/70 hover:text-white transition-colors no-underline"
+                      >
+                        {service.title}
+                      </a>
+                    </li>
+                  )
+                })}
               </ul>
             </div>
 

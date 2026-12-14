@@ -6,7 +6,7 @@ export const SERVICE_ITEMS = [
       'Eficiente, ecologice și economice, panourile solare pentru încălzirea apei transformă energia solară în confort zilnic. Sunt ideale pentru locuințe moderne, reduc costurile la utilități și contribuie la protejarea mediului. O soluție durabilă, cu randament garantat.',
     image: '/images/raze-solar-Q8V1EEvnJgk-unsplash-1-1536x864.jpg',
     alt: 'Montaj panouri solare pe acoperiș',
-    href: '#servicii',
+    href: '/servicii/panouri-solare',
   },
   {
     id: 'centrale-termice',
@@ -15,7 +15,7 @@ export const SERVICE_ITEMS = [
       'Centralele termice reprezintă soluția ideală pentru asigurarea confortului termic și a apei calde menajere în orice locuință. Eficiente, economice și ușor de controlat, acestea oferă independență față de sistemele centralizate și permit reglarea temperaturii în funcție de nevoile fiecărei familii.',
     image: '/images/481106949_3924838104428589_6296520927854816098_n.jpg',
     alt: 'Instalator autorizat centrala termica',
-    href: '#servicii',
+    href: '/servicii/centrale-termice',
   },
   {
     id: 'pompe-de-caldura',
@@ -24,7 +24,7 @@ export const SERVICE_ITEMS = [
       'Pompele de căldură sunt soluții moderne și eficiente pentru încălzirea locuinței și a apei menajere, folosind energie regenerabilă din aer, apă sau sol. Asigură economie de până la 75% la facturi, funcționează tot anul și reduc impactul asupra mediului. Confort, eficiență și sustenabilitate într-un singur sistem.',
     image: '/images/air-source-heat-pump-2.2044x1363-1536x1024.jpg',
     alt: 'Pompa de caldura instalata la exterior',
-    href: '#servicii',
+    href: '/servicii/pompe-de-caldura',
   },
   {
     id: 'incalzire-in-pardoseala',
@@ -33,7 +33,7 @@ export const SERVICE_ITEMS = [
       'Încălzirea în pardoseală oferă un confort termic uniform, eficiență energetică ridicată și un design liber de radiatoare. Este soluția modernă, elegantă și economică pentru orice locuință.',
     image: '/images/WhatsApp-Image-2025-06-05-at-15.13.10_d9ca084d.jpg',
     alt: 'Sistem de încălzire în pardoseală',
-    href: '#servicii',
+    href: '/servicii/incalzire-in-pardoseala',
   },
   {
     id: 'hidrofoare-si-pompe',
@@ -42,7 +42,7 @@ export const SERVICE_ITEMS = [
       'Oferim hidrofoare și pompe fiabile pentru alimentarea cu apă, irigații, drenaj sau creșterea presiunii. Gama include pompe submersibile, de suprafață, de circulație și accesorii, cu montaj, consultanță și service profesional. Soluții eficiente pentru uz casnic, agricol sau industrial.',
     image: '/images/getty-images-YVAQyVwUBD8-unsplash-1536x1029.jpg',
     alt: 'Instalație hidrofor și pompă de apă',
-    href: '#servicii',
+    href: '/servicii/hidrofoare-si-pompe',
   },
   {
     id: 'aer-conditionat',
@@ -51,17 +51,17 @@ export const SERVICE_ITEMS = [
       'Sistemele de aer condiționat moderne asigură răcire eficientă vara și încălzire suplimentară iarna, oferind un climat interior optim. Silențioase, economice și ușor de controlat, ele aduc confort și aer curat în orice spațiu.',
     image: '/images/getty-images-kpZiPQqZSpc-unsplash-1536x1024.jpg',
     alt: 'Montaj aparat de aer condiționat',
-    href: '#servicii',
+    href: '/servicii/aer-conditionat',
   },
 ]
 
 export const NAV_SERVICII_DROPDOWN = [
-  { label: 'Panouri solare', href: '#panouri-solare' },
-  { label: 'Aer condiționat', href: '#aer-conditionat' },
-  { label: 'Centrale termice', href: '#centrale-termice' },
-  { label: 'Hidrofoare și pompe', href: '#hidrofoare-si-pompe' },
-  { label: 'Pompe de căldură', href: '#pompe-de-caldura' },
-  { label: 'Încălzire în pardoseala', href: '#incalzire-in-pardoseala' },
+  { label: 'Panouri solare', href: '/servicii/panouri-solare' },
+  { label: 'Aer condiționat', href: '/servicii/aer-conditionat' },
+  { label: 'Centrale termice', href: '/servicii/centrale-termice' },
+  { label: 'Hidrofoare și pompe', href: '/servicii/hidrofoare-si-pompe' },
+  { label: 'Pompe de căldură', href: '/servicii/pompe-de-caldura' },
+  { label: 'Încălzire în pardoseala', href: '/servicii/incalzire-in-pardoseala' },
 ]
 
 export const HERO_FEATURES = [

@@ -57,9 +57,10 @@ export default function Header({ currentPath = '/', onNavigate }) {
               >
                 <div className="flex items-center gap-1.5">
                   <a
-                    href="/#servicii"
-                    onClick={(e) => handleNavClick(e, '/#servicii')}
-                    className={desktopLinkClass(false)}
+                    href="/servicii"
+                    aria-current={currentPath === '/servicii' ? 'page' : undefined}
+                    onClick={(e) => handleNavClick(e, '/servicii')}
+                    className={desktopLinkClass(currentPath === '/servicii')}
                   >
                     Servicii
                   </a>
@@ -83,8 +84,8 @@ export default function Header({ currentPath = '/', onNavigate }) {
                     {NAV_SERVICII_DROPDOWN.map((item) => (
                       <li key={item.href}>
                         <a
-                          href={`/${item.href}`}
-                          onClick={(e) => handleNavClick(e, `/${item.href}`)}
+                          href={item.href}
+                          onClick={(e) => handleNavClick(e, item.href)}
                           className="block py-[10px] text-[17px] leading-[22px] font-normal text-[#3f3f95] hover:text-[#f67c37] transition-colors no-underline"
                         >
                           {item.label}
@@ -119,9 +120,10 @@ export default function Header({ currentPath = '/', onNavigate }) {
 
               <li>
                 <a
-                  href="/#locatii"
-                  onClick={(e) => handleNavClick(e, '/#locatii')}
-                  className={desktopLinkClass(false)}
+                  href="/locatii"
+                  aria-current={currentPath === '/locatii' ? 'page' : undefined}
+                  onClick={(e) => handleNavClick(e, '/locatii')}
+                  className={desktopLinkClass(currentPath === '/locatii')}
                 >
                   Locații
                 </a>
@@ -187,9 +189,13 @@ export default function Header({ currentPath = '/', onNavigate }) {
             <li>
               <div className="flex items-center justify-between">
                 <a
-                  href="/#servicii"
-                  onClick={(e) => handleNavClick(e, '/#servicii')}
-                  className="block py-2.5 text-[18px] text-[#0f0f24] no-underline"
+                  href="/servicii"
+                  onClick={(e) => handleNavClick(e, '/servicii')}
+                  className={`block py-2.5 text-[18px] no-underline ${
+                    currentPath === '/servicii'
+                      ? 'font-bold text-[#3f3f95]'
+                      : 'text-[#0f0f24]'
+                  }`}
                 >
                   Servicii
                 </a>
@@ -212,8 +218,8 @@ export default function Header({ currentPath = '/', onNavigate }) {
                   {NAV_SERVICII_DROPDOWN.map((item) => (
                     <li key={item.href}>
                       <a
-                        href={`/${item.href}`}
-                        onClick={(e) => handleNavClick(e, `/${item.href}`)}
+                        href={item.href}
+                        onClick={(e) => handleNavClick(e, item.href)}
                         className="block py-1.5 text-[16px] text-[#3f3f95] no-underline"
                       >
                         {item.label}
@@ -251,9 +257,13 @@ export default function Header({ currentPath = '/', onNavigate }) {
             </li>
             <li>
               <a
-                href="/#locatii"
-                onClick={(e) => handleNavClick(e, '/#locatii')}
-                className="block py-2.5 text-[18px] text-[#0f0f24] no-underline"
+                href="/locatii"
+                onClick={(e) => handleNavClick(e, '/locatii')}
+                className={`block py-2.5 text-[18px] no-underline ${
+                  currentPath === '/locatii'
+                    ? 'font-bold text-[#3f3f95]'
+                    : 'text-[#0f0f24]'
+                }`}
               >
                 Locații
               </a>
